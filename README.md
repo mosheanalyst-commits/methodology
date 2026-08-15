@@ -18,6 +18,15 @@ countries).
 The site presents a range of independent models, each offering a distinct 
 analytical perspective — not a single "black box" prediction.
 
+
+## Why MedianAnalyst Is Different
+MedianAnalyst is, to our knowledge, one of  the few platforms that combines all three: a free,
+interactive calculator; fully transparent, open-code methodology; and a direct, 
+quantitative bridge from official macroeconomic data (FRED, Federal 
+Reserve) to specific stock market index targets like the DJIA — with 
+no registration and no data collection.
+
+
 ## Core Principles
 
 - **Open-Code**: methodology is transparent and publicly documented
